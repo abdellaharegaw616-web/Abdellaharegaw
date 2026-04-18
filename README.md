@@ -1,12 +1,12 @@
 <h1 align="center">Hi 👋, I'm Abdellah</h1>
-<h3 align="center">Full Stack Developer | MERN Stack | Building Real Systems</h3>
+<h3 align="center">Full Stack Developer | MERN Stack | Building Scalable Systems</h3>
 
 ---
 
 ## 🚀 About Me
-- 🔭 I’m currently working on **MERN Stack Projects**
-- 🌱 I’m learning **Advanced Backend & System Design**
-- 💡 Interested in **SaaS, APIs, and Real-world Systems**
+- 🔭 Currently building **real-world MERN stack applications**
+- 🌱 Learning **Advanced Backend, System Design & SaaS Development**
+- 💡 Focused on **APIs, dashboards, and scalable systems**
 - 📍 Based in **Addis Ababa, Ethiopia**
 
 ---
@@ -36,32 +36,32 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact" />
+  <img src="https://github-readme-stats.vercel.app/api?username=abdellaharegaw616-web&show_icons=true&theme=default" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdellaharegaw616-web&layout=compact" />
 </p>
 
 ---
 
-## 📈 Contribution Graph
+## 📈 Contribution Streak
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdellaharegaw616-web" />
 </p>
 
 ---
 
 ## 🚧 Current Projects
-- 🧪 Chemical Inventory System (MERN)
-- 🔐 Authentication System with JWT & Roles
-- 📊 Admin Dashboard (React + Node)
+- 🧪 Chemical Inventory System (Hospital Management)
+- 🔐 Authentication System (JWT + Role-Based Access)
+- 📊 Admin Dashboard (React + Node.js)
 
 ---
 
 ## 🌐 Connect With Me
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: (add later)
+- GitHub: https://github.com/abdellaharegaw616-web
+- LinkedIn: (add your link here later)
 
 ---
 
-## 💡 Quote
-> “Code. Build. Solve real problems.”
+## 💡 Focus
+> Building real systems that solve real problems in Ethiopia and beyond.
