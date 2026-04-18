@@ -1,67 +1,77 @@
 <h1 align="center">Hi 👋, I'm Abdellah</h1>
-<h3 align="center">Full Stack Developer | MERN Stack | Building Scalable Systems</h3>
+<h3 align="center">Full Stack MERN Developer | Building Scalable & Real-World Systems</h3>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=abdellaharegaw616-web&label=Profile%20views&color=0e75b6&style=flat" />
+</p>
 
 ---
 
 ## 🚀 About Me
-- 🔭 Currently building **real-world MERN stack applications**
-- 🌱 Learning **Advanced Backend, System Design & SaaS Development**
-- 💡 Focused on **APIs, dashboards, and scalable systems**
-- 📍 Based in **Addis Ababa, Ethiopia**
+- 🔭 Building **real-world MERN stack applications**
+- 🌱 Learning **System Design, Advanced Backend & SaaS**
+- 💡 Focused on solving **real problems in Ethiopia**
+- ⚡ Goal: Build **scalable SaaS products & global systems**
 
 ---
 
 ## 🛠️ Tech Stack
 
-### 💻 Frontend
-![React](https://img.shields.io/badge/-React-black?style=flat&logo=react)
-![HTML](https://img.shields.io/badge/-HTML5-black?style=flat&logo=html5)
-![CSS](https://img.shields.io/badge/-CSS3-black?style=flat&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat&logo=javascript)
+<p align="center">
 
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/-Node.js-black?style=flat&logo=node.js)
-![Express](https://img.shields.io/badge/-Express-black?style=flat&logo=express)
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,js,html,css,git,github,vscode" />
 
-### 🗄️ Database
-![MongoDB](https://img.shields.io/badge/-MongoDB-black?style=flat&logo=mongodb)
-
-### 🔧 Tools
-![Git](https://img.shields.io/badge/-Git-black?style=flat&logo=git)
-![GitHub](https://img.shields.io/badge/-GitHub-black?style=flat&logo=github)
-![VS Code](https://img.shields.io/badge/-VSCode-black?style=flat&logo=visual-studio-code)
+</p>
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=abdellaharegaw616-web&show_icons=true&theme=default" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdellaharegaw616-web&layout=compact" />
+  <img src="https://github-readme-stats.vercel.app/api?username=abdellaharegaw616-web&show_icons=true&hide_border=true" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdellaharegaw616-web&layout=compact&hide_border=true" height="150"/>
 </p>
 
 ---
 
-## 📈 Contribution Streak
+## 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdellaharegaw616-web" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdellaharegaw616-web&hide_border=true"/>
 </p>
 
 ---
 
-## 🚧 Current Projects
-- 🧪 Chemical Inventory System (Hospital Management)
-- 🔐 Authentication System (JWT + Role-Based Access)
-- 📊 Admin Dashboard (React + Node.js)
+## 🚧 Featured Projects
+
+- 🧪 **Chemical Inventory System**  
+  Full MERN system with expiry alerts, RBAC, and dashboard
+
+- 🔐 **Authentication System**  
+  JWT authentication with role-based access control
+
+- 📊 **Admin Dashboard**  
+  Modern React dashboard with analytics and management tools
+
+---
+
+## 📈 Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abdellaharegaw616-web&theme=github-compact" />
+</p>
 
 ---
 
 ## 🌐 Connect With Me
-- GitHub: https://github.com/abdellaharegaw616-web
-- LinkedIn: (add your link here later)
+
+<p align="center">
+  <a href="https://github.com/abdellaharegaw616-web"><img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github" /></a>
+  <!-- Add LinkedIn later -->
+</p>
 
 ---
 
-## 💡 Focus
-> Building real systems that solve real problems in Ethiopia and beyond.
+## 💡 Developer Mindset
+
+> “I don’t just write code — I build systems that solve real-world problems.”
